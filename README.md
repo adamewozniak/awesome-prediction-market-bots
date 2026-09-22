@@ -66,6 +66,7 @@ Open‑source bots for [Manifold Markets](https://manifold.markets), the play‑
 
 ## Multi‑Market Frameworks
 
+- **[Homerun](https://github.com/braedonsaunders/homerun)** — Open-source Polymarket and Kalshi trading platform with Python strategies, backtesting, paper and live trading, copy trading, and a real-time dashboard (AGPL-3.0).
 - **[PredictOS](https://github.com/PredictionXBT/PredictOS)** — Open‑source all‑in‑one framework for prediction markets with a unified interface across platforms and built‑in AI insights for finding alpha.
 - **[NautilusTrader](https://github.com/nautechsystems/nautilus_trader)** — High‑performance, event‑driven algorithmic trading platform with adapters that let you trade Polymarket alongside crypto and equities from one strategy file.
 
@@ -115,3 +116,4 @@ Pull requests welcome. Please follow the [Awesome list guidelines](https://githu
 [![CC0](https://licensebuttons.net/p/zero/1.0/88x31.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 
 To the extent possible under law, the contributors have waived all copyright and related or neighboring rights to this work.
+

@@ -79,6 +79,7 @@ Open‑source bots for [Manifold Markets](https://manifold.markets), the play‑
 
 - **Polyseer** — Open‑source AI research platform that produces systematic, evidence‑based probability estimates for Polymarket and Kalshi using a multi‑agent architecture, Bayesian aggregation, and real‑time data sources.
 - **Polymarket JB Bot** — Telegram bot delivering automated arbitrage alerts, order‑book depth analysis, and closing‑market scans.
+- **[Dissonance.fi](https://dissonance.fi/?utm_source=dir&utm_medium=listing&utm_campaign=adamewozniak)** — Cross-venue prediction market intelligence that matches the same event across Kalshi, Polymarket, Limitless and other venues and flags where their prices disagree, checked after fees and order-book depth. Covers pair and bundle gaps, carry/settlement, relative value and catalyst context, with a free delayed Telegram feed and a Pro plan with real-time alerts and API access.
 
 ## Official APIs & SDKs
 
